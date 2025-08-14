@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Env / secrets
+.env
+
+# Runtime logs & reports (keep folder but ignore contents)
+logs/*
+!logs/.gitkeep
+
+# OS/editor
+.DS_Store
+Thumbs.db
